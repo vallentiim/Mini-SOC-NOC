@@ -1,4 +1,3 @@
-<img width="1206" height="595" alt="WAZUH_ALERTAS" src="https://github.com/user-attachments/assets/ae3c6050-b4ac-422a-a063-351283d30e61" />
 # Mini SOC + NOC Home Lab
 
 Laboratório de monitoramento com ferramentas gratuitas: o **Wazuh** (SIEM, lado SOC) detecta ataques simulados e o **Zabbix** (lado NOC) monitora a disponibilidade dos serviços. Tudo roda em 3 VMs no VirtualBox, numa rede isolada.
