@@ -9,6 +9,7 @@ Laboratório de monitoramento com ferramentas gratuitas: o **Wazuh** (SIEM, lado
 
 - Detecção de ataques simulados (brute force) com o Wazuh
 - Resposta automática: bloqueio do IP do atacante (active response)
+- Webhook com o Discord para comunicar ataques
 - Relatórios de incidente com linha do tempo e evidências
 
 ## Ferramentas
