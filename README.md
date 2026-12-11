@@ -38,8 +38,9 @@ Laboratório de monitoramento com ferramentas gratuitas: o **Wazuh** (SIEM, lado
 <img width="1206" height="595" alt="WAZUH_ALERTAS" src="https://github.com/user-attachments/assets/b043cce6-6efd-4d80-b870-03acc8a0b1f4" />
 
 
+## Zabbix conectado com o Wazuh
 
-
+<img width="1289" height="597" alt="Zabbix_Wazuh" src="https://github.com/user-attachments/assets/b8d0cf27-f7d1-40ff-9f7d-9b8f89003b66" />
 
 
 ## O que aprendi
